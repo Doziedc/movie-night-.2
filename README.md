@@ -5,7 +5,7 @@
 A responsive movie-search app built with Next.js, React, TypeScript and Tailwind CSS. Uses TMDB data.
 
 ![Movie Night Screenshot](./movie-night-detail.png)
-
+ 
 ## 🚀 Getting started
 
 1. Install Node.js 20.9 or newer.
